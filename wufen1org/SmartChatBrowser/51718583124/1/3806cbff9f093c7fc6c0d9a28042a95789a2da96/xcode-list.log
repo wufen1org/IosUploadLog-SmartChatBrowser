@@ -1,0 +1,49 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild -list -workspace /Users/runner/work/SmartChatBrowser/SmartChatBrowser/SmartBrowser.xcworkspace
+
+Information about workspace "SmartBrowser":
+    Schemes:
+        Ads-CN
+        Alamofire
+        AnyThinkGromoreAdapter
+        AnyThinkiOS
+        AnyThinkSDKAdapter
+        BaiduMobAdSDK
+        BURelyFoundation
+        CryptoSwift
+        CryptoSwift-CryptoSwift
+        FDFullscreenPopGesture
+        GDTMobSDK
+        Google-Mobile-Ads-SDK
+        GoogleAppMeasurement
+        GoogleUserMessagingPlatform
+        GoogleUtilities
+        GoogleUtilities-GoogleUtilities_Privacy
+        nanopb
+        nanopb-nanopb_Privacy
+        OneKit
+        Pangrowth
+        PangrowthMedia
+        PersonalizedAdConsent
+        PersonalizedAdConsent-PersonalizedAdConsent
+        Pods-SmartBrowser
+        Pods-SmartBrowserPro
+        Pods-SmartBrowserTest
+        PromisesObjC
+        PromisesObjC-FBLPromises_Privacy
+        RangersAPM
+        RangersAppLog
+        RangersAppLog-RangersAppLog
+        RARegisterKit
+        SDWebImage
+        SDWebImage-SDWebImage
+        SmartBrowser
+        SmartBrowserPro
+        SmartBrowserTest
+        SnapKit
+        SVProgressHUD
+        SwiftyStoreKit
+        UMCommon
+        UMDevice
+        YYImage
+

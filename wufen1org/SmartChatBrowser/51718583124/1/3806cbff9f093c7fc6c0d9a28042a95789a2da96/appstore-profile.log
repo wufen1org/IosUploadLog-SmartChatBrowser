@@ -1,0 +1,4 @@
+Bundle ID 资源匹配：com.mine.smart.browser -> 63N4QC898T
+签名 profile 复用：bundleId=com.mine.smart.browser profile=appstore-com.mine.smart.browser-20261224105852948 [id=SA3SR58QK2] uuid=7d4223c2-af7f-49bd-ada8-ffa0771c4ae5
+签名明细：主应用 SmartBrowser (com.mine.smart.browser) App ID 已注册，已有描述文件。额外能力：无额外声明
+签名 bundleIds: com.mine.smart.browser(appstoreconnect, uuid=7d4223c2-af7f-49bd-ada8-ffa0771c4ae5)

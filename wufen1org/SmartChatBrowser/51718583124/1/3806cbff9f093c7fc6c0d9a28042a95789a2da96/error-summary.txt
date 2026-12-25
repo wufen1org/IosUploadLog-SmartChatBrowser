@@ -1,0 +1,1 @@
+/Users/runner/work/SmartChatBrowser/SmartChatBrowser/SmartBrowser/Browser/DisplaceHunter.swift:284:19: error: getter for 'tab' with Objective-C selector 'tab' conflicts with getter for 'tab' from superclass 'UIViewController' with the same Objective-C selector
